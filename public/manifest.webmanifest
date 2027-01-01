@@ -1,0 +1,21 @@
+﻿{
+  "id": "./",
+  "name": "سامانه حضور و غیاب مارلیک ۵",
+  "short_name": "مارلیک ۵",
+  "description": "سامانه مدیریت حضور و غیاب، شیفت‌ها و حقوق پرسنل",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./login.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#17365d",
+  "icons": [
+    {
+      "src": "./assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

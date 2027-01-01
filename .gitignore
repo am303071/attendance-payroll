@@ -1,0 +1,39 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+/config/sheets.php
+/config/local.php
+/config/*.local.php
+/config/*credentials*.json
+/config/*service-account*.json
+/config/*service_account*.json
+
+# Dependencies
+/vendor/
+
+# Runtime data and logs
+/storage/*
+!/storage/.gitkeep
+*.log
+
+# Backups and temporary files
+/backups/
+/tmp/
+*.bak*
+*.backup*
+*.before*
+*.old
+*.orig
+*~
+
+# Debug files
+/app/debug_*.txt
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+google-service-account.json
